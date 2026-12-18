@@ -1,0 +1,33 @@
+{
+  "name": "Chess King",
+  "short_name": "Chess King",
+  "description": "Play offline chess against Stockfish or pass-and-play with 2 players, clocks, evaluation bar, hints, and PGN export.",
+  "id": "/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#181a1b",
+  "theme_color": "#233827",
+  "categories": ["games", "board"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

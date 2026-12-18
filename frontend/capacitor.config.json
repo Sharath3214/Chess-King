@@ -1,0 +1,8 @@
+{
+  "appId": "com.chessking.app",
+  "appName": "Chess King",
+  "webDir": "dist",
+  "android": {
+    "backgroundColor": "#181a1b"
+  }
+}
